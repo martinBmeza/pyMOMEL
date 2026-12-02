@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pymomel"
+version = "1.0.0"
+authors = [{name = "Martin Meza"}]
+license = {text = "MIT"}
+description = "Independent Python reimplementation of the MOMEL algorithm (Hirst), validated against the Praat momel-intsint plugin"
+requires-python = ">=3.9"
+dependencies = ["numpy"]
+
+[project.optional-dependencies]
+dev = ["pytest", "scipy", "praat-parselmouth"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = [
+    "slow: runs Praat end to end; needs the pinned build and the extracted plugin",
+]

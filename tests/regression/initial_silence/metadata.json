@@ -1,0 +1,23 @@
+{
+  "case": "initial_silence",
+  "generator": "tests/synthetic/cases.py::CASES['initial_silence']",
+  "n_frames": 400,
+  "frame_step_ms": 10.0,
+  "is_boundary_case": true,
+  "params": {
+    "win1": 30,
+    "lo": 60.0,
+    "hi": 750.0,
+    "maxerr": 1.04,
+    "win2": 20,
+    "mind": 5.0,
+    "minr": 0.05
+  },
+  "oracle": {
+    "binary": "momel_linux (plugin momel-intsint, ELF 32-bit i386)",
+    "sha256": "2e5918705a843e2148b1550304fedbf4a110d25ec1671fa82d80d501944dcace",
+    "host_os": "Linux x86-64"
+  },
+  "frozen_on": "2026-08-10",
+  "n_anchors": 4
+}
